@@ -1,0 +1,1 @@
+Face.ahk is an application that allows you to bind keyboard functionalities to facial expressions. This application allows you to press a key by raising your eyebrows or smiling. It's similar to Google's Game Face but with more advanced features.
