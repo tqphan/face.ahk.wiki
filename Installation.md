@@ -1,5 +1,4 @@
-The current version of face.ahk does not come with an installer.
-
+The current version of face.ahk does not come with an installer. Do one of the following:
 
 * Clone the GitHub repository. `git clone https://github.com/tqphan/face.ahk.git`
 * [Download the zip](https://github.com/tqphan/face.ahk/archive/refs/heads/main.zip) and extract it to a directory of your choice. 
