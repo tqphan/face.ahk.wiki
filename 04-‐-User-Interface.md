@@ -5,4 +5,4 @@
 3. Start the Webcam Feed and MediaPipe Predictions
 4. Webcam Feed and Facial Landmarks Overlay
 5. Create a New Binding
-6. Binding 
+6. Binding Preferences
