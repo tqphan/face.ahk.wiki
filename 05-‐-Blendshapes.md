@@ -1,4 +1,4 @@
-Face.ahk can detect the following Blendshapes:
+Face.ahk supports the following Blendshapes:
 
 * browDownLeft
 * browDownRight
