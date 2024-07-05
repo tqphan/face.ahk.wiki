@@ -1,3 +1,4 @@
+Click on the Blendshapes button while the camera is running to see a live updates of the Blendshapes values. 
 Face.ahk supports the following Blendshapes:
 
 * browDownLeft
