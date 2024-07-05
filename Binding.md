@@ -1,0 +1,1 @@
+Each Binding is composed of two sections named "Start" and "Stop". 
