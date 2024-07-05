@@ -1,5 +1,7 @@
 Click on the Blendshapes button while the camera is running to see a live updates of the Blendshapes values. 
+
 <img src="https://tqphan.github.io/img/ui-blendshapes.gif">
+
 Face.ahk supports the following Blendshapes:
 
 * browDownLeft
