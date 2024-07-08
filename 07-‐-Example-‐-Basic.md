@@ -1,6 +1,6 @@
 For this basic example, we will create a binding that presses space key when eyebrows are raised. To detect when eyebrows raise, we will use the blendshape named "browInnerUp". 
 
-We can inspect the Blendshapes to determine a value that works best for you. 
+We can open the Blendshapes window and inspect the value of "browInnerUp". Noticed that the value of "browInnerUp" goes from 0 to 70 when I raised my eyebrows.
 <img src="https://tqphan.github.io/img/ui-blendshapes.gif">
 
 In the "Start" sub-section, we can enter the following information in the text fields:
