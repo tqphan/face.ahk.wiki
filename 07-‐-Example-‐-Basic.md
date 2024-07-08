@@ -10,4 +10,8 @@ In the "Start" sub-section, we can enter the following information in the text f
 * SendInput Expression: `{space}`
 * Debounce: 0
 
+Your binding should look like this.
+
+<img src="https://tqphan.github.io/img/ui-example-basic.jpeg">
+
 Whenever `browInnerUp` is above 50, the space key will be pressed. Keep in mind that the value used in the `browInnerUp` comparison is different for each user. Be sure to check with the Blendshapes values to determine a value that works best for you.
