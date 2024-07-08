@@ -1,1 +1,9 @@
-Example - Simple
+For this basic example, we will create a binding that presses space key when eyebrows are raised. To detect when eyebrows raise, we will use the blendshape named "browInnerUp". 
+
+In the "Start" sub-section, we can enter the following information in the text fields:
+
+Javascript Expression: browInnerUp > 50
+SendInput Expression: {space}
+Debounce: 0
+
+Whenever browInnerUp is above 50, the space key will be pressed. 
