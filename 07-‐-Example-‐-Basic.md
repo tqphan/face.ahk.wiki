@@ -15,3 +15,5 @@ Your binding should look like this.
 <img src="https://tqphan.github.io/img/ui-example-basic.jpeg">
 
 Whenever `browInnerUp` is above 50, the space key will be pressed. Keep in mind that the value used in the `browInnerUp` comparison is different for each user. Be sure to check with the Blendshapes values to determine a value that works best for you.
+
+Face.ahk processes each frame received from the live camera feed. For every frame, the Javascript Expression is evaluated. When the Javascript Expression is evaluated to true, the SendInput Expression would be executed. Use the Debounce slider to set the amount of time (in milliseconds) that `browInnerUp` must be held before the SendInput Expression is executed.
