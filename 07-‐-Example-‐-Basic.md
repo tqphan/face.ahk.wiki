@@ -2,7 +2,7 @@ For this basic example, we will create a binding that presses space key when eye
 
 Open the Blendshapes window and inspect the value of "browInnerUp". Here is a screen recording of the Blendshapes when I raised my eyebrows. Noticed that the value of "browInnerUp" goes from 0 to 70 when I raised my eyebrows.
 
-<img src="https://tqphan.github.io/img/ui-blendshapes.gif">
+<img src="https://tqphan.github.io/img/ui-example-basic-bs.gif">
 
 In the "Start" sub-section, we can enter the following information in the text fields:
 
