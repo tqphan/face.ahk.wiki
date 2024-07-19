@@ -4,13 +4,7 @@ Click on the Blendshapes button while the camera is running to see a live update
 
 Face.ahk supports the following Blendshapes:
 
-Click on the Blendshapes button while the camera is running to see a live updates of the Blendshapes values. 
-
-<img src="https://tqphan.github.io/img/ui-blendshapes.gif">
-
-Face.ahk supports the following Blendshapes:
-
-<center>
+<div align="center">
 <table>
   <tr>
     <td><img src="https://tqphan.github.io/img/bs/blendshape00000.jpg"></td>
@@ -220,4 +214,4 @@ Face.ahk supports the following Blendshapes:
     <td>noseSneerRight</td>
   </tr>
  </table>
-</center>
+</div>
