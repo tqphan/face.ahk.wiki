@@ -4,7 +4,7 @@ Click on the Blendshapes button while the camera is running to see a live update
 
 Face.ahk supports the following Blendshapes:
 
-<div align="center">
+<div align="center" width="100%">
 <table width="100%">
   <tr>
     <td width="50%"><img src="https://tqphan.github.io/img/bs/blendshape00000.jpg"></td>
