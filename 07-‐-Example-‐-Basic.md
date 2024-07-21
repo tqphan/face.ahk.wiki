@@ -2,14 +2,22 @@ For this basic example, we will create a binding that presses space key when eye
 
 Open the Blendshapes window and inspect the value of "browInnerUp". Here is a screen recording of the Blendshapes when I raised my eyebrows. Noticed that the value of "browInnerUp" goes from 0 to 70 when I raised my eyebrows.
 
-<table>
+
+<center>
+<table width="100%">
+    <tr>
+      <th width="1000px">_neutral</th>
+      <th width="1000px">browInnerUp</th>
+    </tr>
   <tr>
-    <td><img src="https://tqphan.github.io/img/bs/blendshape00000.jpg"></td>
-    <td><img src="https://tqphan.github.io/img/bs/blendshape00003.jpg"></td>
-    <td rowspan="2"><img src="https://tqphan.github.io/img/ui-example-basic-bs.gif"></td>
+    <td align="center"><img src="https://tqphan.github.io/img/bs/blendshape00000.jpg"></td>
+    <td align="center"><img src="https://tqphan.github.io/img/bs/blendshape00003.jpg"></td>
+  </tr>
+  <tr colspan="2">
+    <td align="center" colspan="2"><img src="https://tqphan.github.io/img/ui-example-basic-bs.gif"></td>
   </tr>
 </table>
-
+</center>
 In the "Start" sub-section, we can enter the following information in the text fields:
 
 * Javascript Expression: `browInnerUp > 50`
